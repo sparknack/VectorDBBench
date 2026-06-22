@@ -55,7 +55,7 @@
         ],
         "payload_profile": "ids_only",
         "payload_estimated_bytes_per_query": 2000,
-        "inserted_count": null,
+        "inserted_count": 8841823,
         "insert_rows_per_second": 0.0,
         "insert_completion_seconds": 0.0,
         "searchable_after_insert_seconds": 0.0,
@@ -96,7 +96,7 @@
           "bm25_b": null,
           "analyzer_tokenizer": "standard",
           "analyzer_enable_lowercase": true,
-          "analyzer_max_token_length": 40,
+          "analyzer_max_token_length": null,
           "analyzer_stop_words": null,
           "drop_ratio_search": null
         },

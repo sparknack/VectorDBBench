@@ -514,9 +514,9 @@ class MilvusFtsConfig(BaseModel, DBCaseConfig):
     5. analyzer_enable_lowercase: Enable lowercase conversion, default True
        - True: Convert all text to lowercase, improve matching rate
        - False: Preserve original case
-    6. analyzer_max_token_length: Maximum length of individual tokens, default 40
-       - Limit length of overly long words
-       - Set to None to disable this limit
+    6. analyzer_max_token_length: Maximum length of individual tokens, default None
+       - None: Do not add an explicit length filter
+       - Set an integer value to filter overly long words
     7. analyzer_stop_words: Stop words list, default None
        - Comma-separated stop words, e.g., "of,to,the,and,or"
        - These words will be filtered out and not participate in indexing/search
@@ -532,7 +532,7 @@ class MilvusFtsConfig(BaseModel, DBCaseConfig):
     bm25_b: float | None = None
     analyzer_tokenizer: str = "standard"
     analyzer_enable_lowercase: bool = True
-    analyzer_max_token_length: int | None = 40
+    analyzer_max_token_length: int | None = None
     analyzer_stop_words: str | None = None
     drop_ratio_search: float | None = None
 
